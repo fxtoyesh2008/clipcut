@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "clipcut"
+version = "0.1.0"
+description = "Free CLI to cut vertical 1080x1920 clips from stream VODs with ffmpeg"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+[project.scripts]
+clipcut = "clipcut.cli:main"
+[tool.setuptools]
+packages = ["clipcut"]
